@@ -1,4 +1,4 @@
-GitHub has problems handling lfs files when creating a new template. As a result, the "Use as template" button and related methods cause errors.
+GitHub has [problems](https://github.com/JMSLab/Template/issues/45) handling lfs files when creating a new template. As a result, the "Use as template" button and related methods cause errors.
 
 The following method appears to work, which is partially based on this stackoverflow [post](https://stackoverflow.com/questions/10963878/how-do-you-fork-your-own-repository-on-github/43576472#43576472)
 
